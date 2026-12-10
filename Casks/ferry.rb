@@ -1,13 +1,13 @@
 cask "ferry" do
-  version "1.5.6"
+  version "1.6.0"
 
   on_arm do
-    sha256 "c79cfa6a9f4028f4310f987039f88f65748cc018bde141eaf28338739ed6c357"
+    sha256 "da802f137481bec8531e6b522d8bcd4c9df471890711f937ca6c830e6f34717e"
 
     url "https://github.com/rhyvo/Ferry/releases/download/v#{version}/Ferry-#{version}.dmg"
   end
   on_intel do
-    sha256 "ca99dae0447fa4a37fb64d2a0846a6b0aedabd1ba573beaad906b6fdf0fc095a"
+    sha256 "e4698da5570db1b3fb214412b318f90fde0e09cf70e3c97f9669b18b6e5df076"
 
     url "https://github.com/rhyvo/Ferry/releases/download/v#{version}/Ferry-#{version}-Intel.dmg"
   end
